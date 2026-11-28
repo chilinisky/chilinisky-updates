@@ -1,8 +1,8 @@
 {
-    "versionCode":  91,
-    "versionName":  "1.3.72",
-    "releaseNotes":  "tv bug",
+    "versionCode":  92,
+    "versionName":  "1.3.73",
+    "releaseNotes":  "bug de tv",
     "catalogUrl":  "https://raw.githubusercontent.com/chilinisky/chilinisky-updates/main/catalog.json",
-    "mobileApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.72/chilinisky-mobile-v91.apk",
-    "tvApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.72/chilinisky-tv-v91.apk"
+    "mobileApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.73/chilinisky-mobile-v92.apk",
+    "tvApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.73/chilinisky-tv-v92.apk"
 }
