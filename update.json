@@ -1,8 +1,8 @@
 {
-    "versionCode":  96,
-    "versionName":  "1.3.77",
-    "releaseNotes":  "mejoras en tv",
+    "versionCode":  97,
+    "versionName":  "1.3.78",
+    "releaseNotes":  "mejoras de app",
     "catalogUrl":  "https://raw.githubusercontent.com/chilinisky/chilinisky-updates/main/catalog.json",
-    "mobileApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.77/chilinisky-mobile-v96.apk",
-    "tvApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.77/chilinisky-tv-v96.apk"
+    "mobileApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.78/chilinisky-mobile-v97.apk",
+    "tvApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.78/chilinisky-tv-v97.apk"
 }
