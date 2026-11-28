@@ -1,8 +1,8 @@
 {
-    "versionCode":  93,
-    "versionName":  "1.3.74",
-    "releaseNotes":  "bug tv y serie",
+    "versionCode":  94,
+    "versionName":  "1.3.75",
+    "releaseNotes":  "bug de serie",
     "catalogUrl":  "https://raw.githubusercontent.com/chilinisky/chilinisky-updates/main/catalog.json",
-    "mobileApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.74/chilinisky-mobile-v93.apk",
-    "tvApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.74/chilinisky-tv-v93.apk"
+    "mobileApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.75/chilinisky-mobile-v94.apk",
+    "tvApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.75/chilinisky-tv-v94.apk"
 }
