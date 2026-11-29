@@ -1,8 +1,8 @@
 {
-    "versionCode":  98,
-    "versionName":  "1.3.79",
-    "releaseNotes":  "prueba de iframe",
+    "versionCode":  99,
+    "versionName":  "1.3.80",
+    "releaseNotes":  "arreglos de bug",
     "catalogUrl":  "https://raw.githubusercontent.com/chilinisky/chilinisky-updates/main/catalog.json",
-    "mobileApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.79/chilinisky-mobile-v98.apk",
-    "tvApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.79/chilinisky-tv-v98.apk"
+    "mobileApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.80/chilinisky-mobile-v99.apk",
+    "tvApkUrl":  "https://github.com/chilinisky/chilinisky-updates/releases/download/v1.3.80/chilinisky-tv-v99.apk"
 }
